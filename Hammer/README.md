@@ -4,7 +4,7 @@
 
 - **Plataforma:** TryHackMe
 - **Sistema:** Linux
-- **Dificultad:** pendiente de confirmar
+- **Dificultad:** Easy
 
 ## Técnicas utilizadas
 
