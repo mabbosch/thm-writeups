@@ -208,4 +208,4 @@ El comando no nos permite directamente convertirnos en root pero si leer archivo
 
 ## Máquina comprometida
 
-Se consiguió acceso al usuario comte y se verificó la lectura de la flag de root. No se obtuvo una shell interactiva como root.
+
